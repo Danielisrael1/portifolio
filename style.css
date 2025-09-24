@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins';
+}
+
+.humburger{
+    width: 30px;
+    height:30px;
+    background-image: url("./assets/IMG_2679.PNG");
+    /* border: 2px solid black; */
+    background-position: center;
+    background-size: contain;
+    display: none;
+}
+
+
+header{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    align-items: center;
+    height: 80px;
+}
+
+header ul{
+    display: flex;
+    /* background-color: white; */
+    width: 45%;
+    justify-content: space-between;
+
+}
+header ul li{
+    list-style: none;
+    cursor: pointer;
+    
+}
+header ul li:hover{
+    
+    color: white;
+    font-weight: bold;
+
+}
+.pic{
+    width: 50%;
+    
+}
+.hero{
+    display: flex;
+    height: 70%;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 30px;
+    gap: 50px;
+    /* background-color: aquamarine; */
+    
+}
+.img-container{
+    /* background-color: yellow; */
+    background-image: url("assets/dan.jpg");
+    height: 500px;
+    width: 40%;
+    background-position: center;
+    /* border-radius: 50px; */
+    background-size: contain;
+    background-repeat: no-repeat;
+    flex-basis: 30%;
+}
+.info{
+    /* background-color: red; */
+    flex-basis: 70%;
+    padding: 10px;
+}
+.about-me{
+    padding-left: 10%;
+    padding-right: 10%;
+    text-align: center;
+}
+.card{
+    border: 2px solid red;
+
+    width: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 5px 5px 5px  red;
+    
+    
+}
+.icon{
+    width: 70px;
+    height: 70px;
+}
+
+.skills{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+.card-container{
+    width: 95%;
+    /* background-color:beige; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    gap: 20px;
+}
+
+.project{
+    /* border: 2px solid blue; */
+    background-color: rgb(196, 195, 197);
+    width: 300px;
+    height: 500px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.project img{
+    width: 95%;
+    border-radius: 10px;
+}
+.Projects{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+    
+}
+.projects-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 70px;
+    text-align: center;
+    width: 95%;
+    margin: 20px;
+    
+}
+.project button{
+    width: 95%;
+    /* height: 20px; */
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    box-shadow: 7px 7px 7px;
+    
+}
+.pjt-discription{
+    padding: 7px;
+    height: 130px;
+    width: 95%;
+    /* background-color: red; */
+}
+.project:hover{
+    width: 315px;
+    height: 515px;
+    border: 2px solid blueviolet;
+    transition-duration: 0.5s;
+}
+.project button:hover{
+    background-color: aquamarine;
+    width: 100%;
+    transition-duration: 0.5ms;
+    font-size: 20px;
+}
+.contact-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 600px;
+    /* background-color: royalblue; */
+
+}
+.contact-form{
+    background-color: rgb(178, 178, 178);
+    /* border: 2px solid red;  */
+    height: 45vh;
+    width: 40%;
+    gap: 30px;
+    border-radius: 20px;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.field-group{
+    /* background-color: aqua; */
+    width: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+
+}
+.btn{
+    width: 90%;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 2px 2px 2px;
+}
+label{
+    width: 80px;
+}
+
+@media screen and (max-width:760px) {
+    header{
+        background-color: aquamarine;
+    }
+    header ul{
+    display: flex;
+    /* background-color: white; */
+    width: 45%;
+    justify-content: space-between;
+    display: none;
+
+    }
+    .humburger{
+    width: 30px;
+    height:30px;
+    background-image: url("./assets/IMG_2679.PNG");
+    /* border: 2px solid black; */
+    background-position: center;
+    background-size: contain;
+    display: block;
+    cursor: pointer;
+}
+.dropdown{
+    height: 300px;
+    background-color: red;
+     
+    
+}
+
+}
